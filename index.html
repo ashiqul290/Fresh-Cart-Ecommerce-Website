@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fresh Cart Ecommerce Website</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!-- Bootstrap CSS v5.2.1 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <!-- font awesome link -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Css link -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+   
+     
+ <header>
+  <nav
+    class="navbar navbar-expand-sm navbar-light bg-light"
+  >
+    <div class="container">
+      <a class="navbar-brand" href="#"><i class="fa-solid fa-cart-shopping"></i>FreshCart</a>
+      
+      <button
+        class="navbar-toggler d-lg-none"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#collapsibleNavId"
+        aria-controls="collapsibleNavId"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="collapsibleNavId">
+        
+        <form class="d-flex my-2  me-auto my-lg-0">
+          <input
+            class="form-control "
+            type="search"
+            placeholder="Search"
+          />
+          <button
+            class="btn btn-outline-success my-2 my-sm-0"
+            type="submit"
+          >
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+          <button
+            class="Location btn btn-outline-success my-2 my-sm-0"
+            type="submit"
+          >
+          <i class="fa-solid fa-location-dot"></i>
+           Location</button>
+        </form>
+        <div class="navbar-nav mt-2 mt-lg-0">
+          <button type="button" class="btn btn-primary position-relative">
+            <i class="fa-solid fa-heart"></i>
+            <span class="position-absolute top-0 start-100 translate-middle p-2 bg-danger border border-light rounded-circle">
+              <span class="visually-hidden">New alerts</span>
+            </span> 
+          </button>
+          <button type="button" class="btn btn-primary position-relative">
+            <i class="fa-solid fa-user"></i>
+              <span class="position-absolute top-0 start-100 translate-middle p-2 bg-danger border border-light rounded-circle">
+                <span class="visually-hidden">New alerts</span>
+              </span>  
+             </button>
+
+              <button type="button" class="btn btn-primary position-relative">
+                <i class="fa-solid fa-suitcase-rolling"></i>
+                <span class="position-absolute top-0 start-100 translate-middle p-2 bg-danger border border-light rounded-circle">
+                  <span class="visually-hidden">New alerts</span>
+                </span>     </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div class="container">
+    <div class="menu-item">
+      <div class="btn-group mt-2">
+        <button class="btn btn-secondary btn-lg dropdown-toggle" type="button" data-bs-toggle="dropdown"
+          aria-expanded="false">
+          All Departments
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="">Snacks & Munchies</a></li>
+          <li><a class="dropdown-item" href="">Fruits & Vegetables</a></li>
+          <li><a class="dropdown-item" href="">Cold Drinks & Juices</a></li>
+          <li><a class="dropdown-item" href="">Breakfast & Instant Food</a></li>
+          <li><a class="dropdown-item" href="">Bakery & Biscuits</a></li>
+          <li><a class="dropdown-item" href="">Chicken, Meat& Fish</a></li>
+        </ul>
+      </div>
+    
+      <div class="btn-group">
+        <button type="button" class="btn btn-danger dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+          Home
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Home Default</a></li>
+          <li><a class="dropdown-item" href="#">Home Modern</a></li>
+          <li><a class="dropdown-item" href="#">Something else here</a></li>
+          <li><a class="dropdown-item" href="#">Home Creative</a></li>
+          <li><a class="dropdown-item" href="#">Home Local Store</a></li>
+          <li><a class="dropdown-item" href="#">Home Minimalist</a></li>
+        </ul>
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn btn-danger dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+          Shop
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Shop Grid - Filter</a></li>
+          <li><a class="dropdown-item" href="#">Shop Grid - 3 column</a></li>
+          <li><a class="dropdown-item" href="#">Shop List - Filter</a></li>
+          <li><a class="dropdown-item" href="#">Shop - Filter</a></li>
+          <li><a class="dropdown-item" href="#">Shop Wide</a></li>
+          <li><a class="dropdown-item" href="#">Shop Single</a></li>
+          <li><a class="dropdown-item" href="#">Shop Single v2</a></li>
+          <li><a class="dropdown-item" href="#">Shop Wishlist</a></li>
+          <li><a class="dropdown-item" href="#">Shop Cart</a></li>
+          <li><a class="dropdown-item" href="#">Shop Checkout</a></li>
+        </ul>
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn btn-danger dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+          Stores
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Store List</a></li>
+          <li><a class="dropdown-item" href="#">Store Grid</a></li>
+          <li><a class="dropdown-item" href="#">Something else here</a></li>
+          <li><a class="dropdown-item" href="#">Store Single</a></li>
+        </ul>
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn btn-danger dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+          Mega Menu
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Home Default</a></li>
+          <li><a class="dropdown-item" href="#">Home Modern</a></li>
+          <li><a class="dropdown-item" href="#">Something else here</a></li>
+          <li><a class="dropdown-item" href="#">Home Creative</a></li>
+          <li><a class="dropdown-item" href="#">Home Local Store</a></li>
+          <li><a class="dropdown-item" href="#">Home Minimalist</a></li>
+        </ul>
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn btn-danger dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+          Pages
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Blog</a></li>
+          <li><a class="dropdown-item" href="#">Blog Single</a></li>
+          <li><a class="dropdown-item" href="#">Blog Category</a></li>
+          <li><a class="dropdown-item" href="#">About us</a></li>
+          <li><a class="dropdown-item" href="#">404 Error</a></li>
+          <li><a class="dropdown-item" href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn btn-danger dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+          Account
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Sign in</a></li>
+          <li><a class="dropdown-item" href="#">Signup</a></li>
+          <li><a class="dropdown-item" href="#">Forgot Password</a></li>
+          <li><a class="dropdown-item" href="#">Sign in</a></li>
+          <li><a class="dropdown-item" href="#">Signup</a></li>
+        </ul>
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn btn-danger " data-bs-toggle="dropdown" aria-expanded="false">
+          Dashboard
+        </button>
+    
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn btn-danger dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+          Docs
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">
+              <div class="docs-flex">
+                <i class="fa-solid fa-file-lines"></i>
+                <div class="docs-item">
+                  <h5>Documentation </h5>
+                  <p>Browse the all documentation</p>
+                </div>
+              </div>
+            </a></li>
+    
+          <li><a class="dropdown-item" href="#">
+              <div class="docs-flex">
+                <i class="fa-solid fa-dice-d6"></i>
+                <div class="docs-item">
+                  <h5>Changelog v1.0.0 </h5>
+                  <p>Browse the all documentation</p>
+                </div>
+              </div>
+            </a></li>
+        </ul>
+      </div>
+      </div>
+  </div>
+ </header>
+ 
+ <!-- benner area -->
+ <div class="container">
+<div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./bener.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./Screenshot 2025-06-17 151152.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item active">
+      <img src="./bener.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+</div>
+
+<!-- Main area -->
+    <main>
+      <div class="container">
+        <div class="item-feat">
+          <h3>Featured Categories</h3>
+          <div class="img-area">
+
+            <div class="card" >
+              <img src="./category-baby-care.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <p class="card-text">
+                  Baby-Care
+                </p>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./category-chicken-meat-fish.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <p class="card-text">
+                  Chicken-Meat-fish
+                </p>
+              </div>
+            </div>
+            <div class="card" >
+              <img src="./category-cleaning-essentials.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <p class="card-text">
+                  Cleaning-Essentials
+                </p>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./category-cold-drinks-juices.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <p class="card-text">
+                  Cold-Drinks-Juices
+                </p>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./category-fruits-vegetables.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <p class="card-text">
+                  Fruits-Vegetables
+                </p>
+              </div>
+            </div>
+            <!-- <div class="card" style="width: 18rem;">
+              <img src="./category-pet-care.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <p class="card-text">
+                  Pet-Care
+                </p>
+              </div> -->
+            </div>  
+          </div>
+
+          <div class="popular-item-area">
+            <h3> Popular Products</h3>
+
+            <div class="prodecr-area">
+              <div class="flex-prodect">
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-1 (1).jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Haldiram's Sev Bhujia</h5>
+                    <p class="card-text">
+                      $25
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-2.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">NutriChoice Digestive</h5>
+                    <p class="card-text">
+                      $30
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-3.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Cadbury 5 Star Chocolate
+                    </h5>
+                    <p class="card-text">
+                      $25
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-4.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Onion Flavour Potato
+                    </h5>
+                    <p class="card-text">
+                      $25
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-5.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Salted Instant Popcorn
+                    </h5>
+                    <p class="card-text">
+                      $25
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-6.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Blueberry Greek Yogurt
+                    </h5>
+                    <p class="card-text">
+                      $40
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-7.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Britannia Cheese Slices
+                    </h5>
+                    <p class="card-text">
+                      $35
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-8.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Kellogg's Original Cereals
+                    </h5>
+                    <p class="card-text">
+                      $25
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-9.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Slurrp Millet Chocolate
+                    </h5>
+                    <p class="card-text">
+                      $25
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-1 (1).jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Amul Butter - 500 g
+                    </h5>
+                    <p class="card-text">
+                      $25
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-10.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                      Amul Butter - 500 g
+                    </h5>
+                    <p class="card-text">
+                      $25
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+                <div class="card" style="width: 18rem;">
+                  <img src="./product-img-3 (1).jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                      Cadbury 5 Star Chocolate
+                    </h5>
+                    <p class="card-text">
+                      $25
+                    </p>
+                    <div class="card">
+                      <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                    </div>
+                  </div>  
+                </div>
+              </div>
+            </div>
+          </div>
+
+            <div class="daily-sell">
+              <h3>Daily Best Sells</h3>
+              <div class="item-sell">
+                <div class="first">
+                  
+
+                  <div class="card" style="width: 18rem;">
+                    <img src="./coffee.png" alt="coffee" class="card-img-top">
+                    </div>
+                    
+
+                  <div class="card" style="width: 18rem;">
+                    <img src="./product-img-11.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Roast Ground Coffee</h5>
+                      <p class="card-text">
+                        $20 <sub><del>$25</del></sub>
+                      </p>
+                      
+                      <div class="card">
+                        <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                      </div>
+                    </div>
+                    </div>
+                  <div class="card" style="width: 18rem;">
+                    <img src="./product-img-12.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Crushed Tomatoes</h5>
+                      <p class="card-text">
+                        $15 <sub><del>20</del></sub>
+                      </p>
+                      <div class="card">
+                        <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                      </div>
+                    </div>
+                    </div>
+                  <div class="card" style="width: 18rem;">
+                    <img src="./product-img-13.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Golden Pineapple</h5>
+                      <p class="card-text">
+                        $15 <sub><del>20</del></sub>
+                      </p>
+                      <div class="card">
+                        <a href="#" class="btn btn-primary"> <i class="fa-solid fa-plus"></i>Add</a>
+                      </div>
+                    </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="two">
+                  <div class="content-box">
+                    <i class="fa-solid fa-clock"></i>
+                    <h4>10 minute grocery now</h4>
+                    <p>Get your order delivered to your doorstep at the earliest from FreshCart pickup stores near you.</p>
+                  </div>
+                  <div class="content-box">
+                    <i class="fa-solid fa-gift"></i>
+                    <h4>Best Prices & Offers</h4>
+                    <p>Cheaper prices than your local supermarket, great cashback offers to top it off. Get best pricess & offers.</p>
+                  </div>
+                  <div class="content-box">
+                    <i class="fa-solid fa-box"></i>
+                    <h4>Wide Assortment</h4>
+                    <p>Choose from 5000+ products across food, personal care, household, bakery, veg and non-veg & other categories.</p>
+                  </div>
+                  <div class="content-box">
+                    <i class="fa-solid fa-rotate"></i>
+                    <h4>Easy Returns</h4>
+                    <p>Not satisfied with a product? Return it at the doorstep & get a refund within hours. No questions asked policy .</p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+        </div>
+    </main>
+   
+
+    <footer>
+      <div class="container">
+
+   
+      <div class="footer-area">
+        <div class="item">
+          <h5>Categories</h5>
+          <div class="grid">
+          <div class="one"><ul>
+            <li><a href="">Vegetables & Fruits</a></li>
+            <li><a href="">Breakfast & instant food</a></li>
+            <li><a href="">Bakery & Biscuits</a></li>
+            <li><a href="">Atta, rice & dal</a></li>
+            <li><a href="">Organic & gourmet</a></li>
+            <li><a href="">Sauces & spreads</a></li>
+            <li><a href="">Baby care</a></li>
+            <li><a href="">Cleaning essentials</a></li>
+            <li><a href="">Personal care</a></li>
+            </ul></div>
+          <div class="two">
+            <ul>
+                <li><a href="">Dairy, bread & eggs</a></li>
+                <li><a href="">Cold drinks & juices</a></li>
+                <li><a href="">Masala, oil & more</a></li>
+                <li><a href="">Chicken, meat & fish</a></li>
+                <li><a href="">Paan corner</a></li>
+                <li><a href="">Pharma & wellness</a></li>
+                <li><a href="">Home & office</a></li>
+                <li><a href="">Tea, coffee & drinks</a></li>
+                <li><a href="">Pet care</a></li>
+            </ul>
+          </div>
+          </div>
+        </div>
+          <div class="item">
+            <h5>Get to know us</h5>
+            <ul>
+              <li><a href=""> Company</a></li>
+              <li><a href="">About</a></li>
+              <li><a href="">Blog</a></li>
+              <li><a href="">Help Center</a></li>
+              <li><a href="">Our Value</a></li>
+            </ul>
+          </div>
+          <div class="item">
+            <h5>For Consumers</h5>
+            <ul>
+              <li><a href=""> Payments</a></li>
+              <li><a href="">Shipping</a></li>
+              <li><a href="">Product Returns</a></li>
+              <li><a href="">FAQ</a></li>
+              <li><a href="">Shop Checkout</a></li>
+            </ul>
+          </div>
+          <div class="item">
+            <h5>Become a Shopper</h5>
+            <ul>
+              <li><a href="">Shopper Opportunities
+              
+            
+                </a></li>
+              <li><a href="">Become a Shopper</a></li>
+              <li><a href="">Earnings</a></li>
+              <li><a href="">Ideas & Guides</a></li>
+              <li><a href="">New Retailers</a></li>
+            </ul>
+          </div>
+          <div class="item">
+            <h5>Freshcart programs</h5>
+            <ul>
+              <li><a href=""> Freshcart programs</a></li>
+              <li><a href="">Gift Cards</a></li>
+              <li><a href="">Promos & Coupons</a></li>
+              <li><a href="">Freshcart Ads</a></li>
+              <li><a href="">Careers</a></li>
+            </ul>
+          </div>
+
+        
+      </div>
+
+      <div class="pement-area">
+        <div class="left">
+          <h6>Payment Partners</h6>
+          <img src="./amazonpay.svg" alt="">
+          <img src="./american-express.svg" alt="">
+          <img src="./mastercard.svg" alt="">
+          <img src="./paypal.svg" alt="">
+          <img src="./visa.svg" alt="">
+        </div>
+        <div class="right">
+          <h6>Get deliveries with FreshCart</h6>
+          <img src="./appstore-btn.svg" alt="">
+          <img src="./googleplay-btn.svg" alt="">
+        </div>
+      </div>
+     
+      <div class="footer-end">
+        <h4>© 2025 - 2028 FreshCart eCommerce HTML Template. All rights reserved. Powered by</h4>
+        <div class="follow">
+          <h6>Follow us on
+          </h6>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-square-twitter"></i>
+        </div>
+
+      </div>
+
+
+
+    </div>
+    </footer>
+
+
+
+    <!-- Bootstrap JavaScript Libraries -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+      integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

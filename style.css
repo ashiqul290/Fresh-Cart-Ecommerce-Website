@@ -1,0 +1,548 @@
+.container {
+    --bs-gutter-x: 0rem;
+}
+.navbar-brand{
+  font-weight: bold;
+  font-size: 30px;
+  color: rgb(10, 6, 245);
+}
+.navbar-brand:hover{
+  color: rgba(0, 0, 0, 0.815);
+}
+
+header{
+  /* position: fixed; */
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.363);
+}
+ form .form-control{
+  width: 400px;
+  border: 1px solid rgba(0, 0, 0, 0.658);
+}
+.Location{
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  color: rgba(0, 0, 0, 0.678);
+  border: 1px solid rgba(0, 0, 0, 0.459);
+  font-weight: bold;
+  font-size: 14px;
+  margin-left: 20px;
+}
+.Location:hover{
+  background: teal;
+}
+.navbar-nav {
+  display: flex;
+  gap: 15px;
+}
+.navbar-nav button{
+  background: none;
+  border: 1px solid gray;
+color: green;
+font-size: 20px;
+}
+.navbar-nav button:hover{
+  background: none;
+  color: gray;
+}
+.menu-item .btn-group  .btn-danger{
+background: none;
+border: none;
+color: #000;
+font-weight: bold;
+}
+.docs-flex {
+  display: flex;
+  align-items: center;
+}
+.docs-flex i{
+  font-size: 30px;
+  margin-right: 10px;
+}
+.menu-item .btn-group button{
+  border: none;
+  background: green;
+  font-weight: bold;
+}
+.menu-item .btn-group:nth-child(1) button:hover{
+color: white;
+background: rgba(0, 0, 0, 0.685);
+}
+.menu-item .btn-group button:hover{
+color: green;
+}
+#acount-menu button{
+background: none;
+color: #000;
+}
+#acount-menu button{
+background: none;
+
+}
+main{
+  width: 100%;
+  margin-bottom: 6rem;
+}
+
+.item-feat{
+  width: 100%;
+  margin-bottom: 30px;
+}
+.item-feat h3{
+  margin-top: 20px;
+  font-size: 35px;
+}
+
+.item-feat .img-area{
+  width: 100%;
+display: flex;
+gap: 20px;
+justify-content: space-evenly;
+}
+.popular-item-area{
+  margin-top: 10rem;
+
+}
+.popular-item-area h3{
+  margin-top: 20px;
+  font-size: 35px;
+}
+.popular-item-area  .flex-prodect{
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+ justify-content: space-between;
+}
+.popular-item-area .prodecr-area .card{
+  margin-top: 30px;
+  margin-bottom: 20px;
+  
+}
+
+.daily-sell{
+  margin-top: 40px;
+}
+.daily-sell h3{
+  margin-top: 20px;
+  font-size: 35px;
+}
+
+.daily-sell .first{
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.daily-sell .two{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+.daily-sell .two .content-box{
+  width: 22%;
+  background: #00000031;
+  border-radius: 10px;
+  padding: 10px;
+}
+.daily-sell .two .content-box i {
+  font-size: 25px;
+  display: block;
+  justify-self: center;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: rgb(13, 91, 207);
+}
+.daily-sell .two .content-box h4{
+  font-size: 25px;
+  color: #000;
+}
+.daily-sell .two .content-box p{
+  color: #000000a6;
+  font-weight: bold;
+}
+footer{
+  padding-top: 50px;
+  background: #00000033;
+  padding-bottom: 40px;
+}
+.footer-area{
+ display: flex;
+ justify-content: space-between;
+ text-align: left;
+}
+.footer-area .item h5{
+  margin-left: 30px;
+  font-weight: bold;
+}
+.footer-area .item .grid{
+  display: flex;
+  
+}
+
+.footer-area ul li{
+  list-style: none;
+}
+.footer-area ul li a{
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.671);
+  font-weight: bold;
+}
+
+.pement-area{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  
+}
+.pement-area .left{
+display: flex;
+gap: 15px;
+align-items: center;
+}
+.pement-area .left h6{
+  margin-right: 5px;
+}
+.pement-area .right{
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+footer h4{
+  font-size: 20px;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+.footer-end{
+/* display: flex;
+justify-content: space-between; */
+margin-top: 30px;
+}
+.footer-end .follow{
+  display: flex;
+  margin-top: 20px;
+  gap: 20px;
+}
+.footer-end .follow h6{
+  font-size: 20px;
+}
+.footer-end .follow  i{
+  font-size: 40px;
+  color: rgba(0, 0, 0, 0.582);
+}
+
+.footer-end .follow  i:hover{
+  color:aqua ;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  height: 30px;
+  text-shadow: 0 0 50px rgb(8, 62, 240);
+}
+
+/* responsive part  */
+
+@media (min-width: 320px) and 
+(max-width:576px) {
+  .navbar-brand {
+    font-size: 19px;
+}
+.w-100 {
+    width: 96%!important;
+}
+form .form-control {
+    width: 200px;
+}
+.my-2 {
+    margin-top: 0rem!important;
+    margin-bottom: 0rem!important;
+}
+.Location {
+    /* font-size: 8px;
+    margin-left: 8px; */
+    display: none;
+}
+.navbar-nav button {
+  max-width:50px;
+    font-size: 12px;
+}
+.navbar-nav {
+    display: block;
+    gap: 50px;
+    margin-left: 50px;
+}
+.menu-item .btn-group button {
+  font-size: 16px;
+}
+div {
+  box-sizing: initial;
+}
+.menu-item .btn-group  .btn-danger {
+   font-size: 16px;
+}
+.item-feat h3 {
+    font-size: 30px;
+    text-align: center;
+}
+.item-feat .img-area {
+    display: grid;
+    grid-template-columns: auto ;
+}
+ .popular-item-area h3 {
+    margin-top: 0px;
+    font-size:30px;
+    text-align: center;
+}
+.popular-item-area  .flex-prodect {
+    grid-template-columns:  auto;
+    justify-content: center;
+}
+.daily-sell h3 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.daily-sell .first {
+    display: grid;
+    justify-content: center;
+    gap: 20px;
+}
+ .daily-sell .two {
+    display: grid;
+    grid-template-columns: auto;
+    justify-content: center;
+    gap: 20px;
+}
+.daily-sell .two .content-box {
+    width: 80%;
+  margin: 0 auto;
+}
+.footer-area {
+    display: grid;
+    justify-content: center;
+}
+.pement-area {
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.footer-area .item h5 {
+    margin-left: 0px;
+}
+ol, ul {
+    padding-left: 0rem;
+}
+.pement-area .left h6 {
+    margin-right: 0px;
+    font-size: 14px;
+}
+.pement-area .right {
+    display: flex;
+  flex-wrap: wrap;
+}
+
+
+}
+@media (min-width: 577px) and 
+(max-width:766px) {
+  .navbar-brand {
+    font-size: 19px;
+}
+
+
+form .form-control {
+    width: 200px;
+}
+
+.Location {
+    /* font-size: 8px;
+    margin-left: 8px; */
+    display: none;
+}
+.navbar-nav button {
+  max-width:50px;
+    font-size: 12px;
+}
+.navbar-nav {
+    display: block;
+    gap: 50px;
+    margin-left: 50px;
+}
+.menu-item .btn-group button {
+  font-size: 16px;
+}
+div {
+  box-sizing: initial;
+}
+.menu-item .btn-group  .btn-danger {
+   font-size: 16px;
+}
+.item-feat h3 {
+    font-size: 30px;
+    text-align: center;
+}
+.item-feat .img-area {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+ .popular-item-area h3 {
+    margin-top: 0px;
+    font-size:30px;
+    text-align: center;
+}
+.popular-item-area  .flex-prodect {
+    grid-template-columns:  auto auto;
+    gap: 20px;
+    justify-content: center;
+}
+.daily-sell h3 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.daily-sell .first {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    gap: 20px;
+}
+ .daily-sell .two {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    gap: 20px;
+}
+.daily-sell .two .content-box {
+    width: 80%;
+  margin: 0 auto ;
+}
+.footer-area {
+    display: grid;
+    justify-content: center;
+}
+.pement-area {
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.footer-area .item h5 {
+    margin-left: 0px;
+}
+ol, ul {
+    padding-left: 0rem;
+}
+.pement-area .left h6 {
+    margin-right: 0px;
+    font-size: 14px;
+}
+.pement-area .right {
+    display: flex;
+  flex-wrap: wrap;
+}
+
+
+}
+@media (min-width: 767px) and 
+(max-width:992px) {
+  .navbar-brand {
+    font-size: 19px;
+}
+
+
+form .form-control {
+    width: 200px;
+}
+
+.Location {
+    /* font-size: 8px;
+    margin-left: 8px; */
+    display: none;
+}
+.navbar-nav button {
+  max-width:50px;
+    font-size: 12px;
+}
+.navbar-nav {
+    display: block;
+    gap: 50px;
+    margin-left: 50px;
+}
+.menu-item .btn-group button {
+  font-size: 16px;
+}
+div {
+  box-sizing: initial;
+}
+.menu-item .btn-group  .btn-danger {
+   font-size: 16px;
+}
+.item-feat h3 {
+    font-size: 30px;
+    text-align: center;
+}
+.item-feat .img-area {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+ .popular-item-area h3 {
+    margin-top: 0px;
+    font-size:30px;
+    text-align: center;
+}
+.popular-item-area  .flex-prodect {
+    grid-template-columns:  auto auto;
+    gap: 20px;
+    justify-content: center;
+}
+.daily-sell h3 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.daily-sell .first {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    gap: 20px;
+}
+ .daily-sell .two {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    gap: 20px;
+}
+.daily-sell .two .content-box {
+    width: 80%;
+  margin: 0 auto ;
+}
+.footer-area {
+    display: grid;
+    justify-content: center;
+}
+.pement-area {
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.footer-area .item h5 {
+    margin-left: 0px;
+}
+ol, ul {
+    padding-left: 0rem;
+}
+.pement-area .left h6 {
+    margin-right: 0px;
+    font-size: 14px;
+}
+.pement-area .right {
+    display: flex;
+  flex-wrap: wrap;
+}
+
+
+}
+
+
+
+
+
